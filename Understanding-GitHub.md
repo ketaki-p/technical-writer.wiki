@@ -21,3 +21,4 @@ GitHub is a easy way to write down your writeups and easily share it with throug
 |h3|This function is used to create third header. The default font size of this header is 12|
 |'---'|This sign is used to create columns of a table| 
 
+![GitHub Image](https://github.com/ketaki-p/technical-writer/blob/main/2021-07-02_18-58-32.jpg)
