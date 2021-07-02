@@ -1,3 +1,11 @@
+# Table of Content
+1. [Introduction](Introduction)
+2. [Get started](Get-started)
+   2.1 [Understanding GitHub](Understanding-GitHub)
+3. [Create repository](How-to-create-repository)
+4. [How to use headers and tables](How-to-use-headers-and-tables)
+
+# Introduction
 GitHub is a easy way to write down your writeups and easily share it with through links
 
 # Get started
