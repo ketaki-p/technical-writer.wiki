@@ -14,8 +14,10 @@ GitHub is a easy way to write down your writeups and easily share it with throug
   8. Select "Create account".
 
 # How to use headers and tables 
-  | Functions| Description |--- | --- | ---
-  |h1|This function is used to create first header. The default font size of this header is 16|
-  |h2|This function is used to create second header. The default font size of this header is 14|
-  |h3|This function is used to create third header. The default font size of this header is 12|
-  |"|"|This sign is used to create columns of a table. Open close this symbol and for one column create columns one after the other. For creating rows just enter and start next columns| 
+| Functions | Description |
+--- | --- 
+|h1|This function is used to create first header. The default font size of this header is 16|
+|h2|This function is used to create second header. The default font size of this header is 14|
+|h3|This function is used to create third header. The default font size of this header is 12|
+|'---'|This sign is used to create columns of a table| 
+
