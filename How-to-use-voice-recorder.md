@@ -18,7 +18,7 @@ Please follow the below steps for operating voice recorder
 
 # How to use the recorded files
 Following table shows the list of operations you can perform on recorded files.
-|Function name | Action |...|
+|Function name | Action |---
 |Rename| You can rename your recording with a suitable title|
 |Share| You can share the recordings through different applications from the given options|
 |Trim| You can edit the recording to select part you do not want to keep in the final recording|
