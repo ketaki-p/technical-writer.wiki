@@ -1,5 +1,5 @@
 # Learn how to use a voice recorder
-## This document will help you to understand how to record voice or any sound using a voice recorder.
+This document will help you to understand how to record voice or any sound using a voice recorder.
 
 # Getting started
 You need to have a desktop or a laptop to use a voice recorder.
@@ -18,8 +18,8 @@ Please follow the below steps for operating voice recorder
 
 # How to use the recorded files
 Following table shows the list of operations you can perform on recorded files.
-|Function name | Action | 
---- | ---
+|Function name | Action | Symbol |
+--- | --- | ---
 |Play| Click on the triangle symbol to play your recorded audio|
 |Rename| You can rename your recording with a suitable title|
 |Share| You can share the recording through different applications from the given options|
