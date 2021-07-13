@@ -22,7 +22,7 @@ Please follow the below steps for operating voice recorder
 Following table shows the list of operations you can perform on recorded files.
 |Function name | Action | Symbol |
 --- | --- | ---
-|Play| Click on the triangle symbol to play your recorded audio|![](https://github.com/ketaki-p/technical-writer/blob/main/play%20image.png)|
+|Play| You can play the recorded files to play the audios|![](https://github.com/ketaki-p/technical-writer/blob/main/play%20image.png)|
 |Rename| You can rename your recording with a suitable title|![](https://github.com/ketaki-p/technical-writer/blob/main/rename%20image.png)|
 |Share| You can share the recording through different applications from the given options|![](https://github.com/ketaki-p/technical-writer/blob/main/share%20image.png)|
 |Trim| You can edit the recording to select part you do not want to keep in the final recording|![](https://github.com/ketaki-p/technical-writer/blob/main/trim%20image.png)|
