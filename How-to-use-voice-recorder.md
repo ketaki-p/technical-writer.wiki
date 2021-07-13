@@ -11,7 +11,7 @@ Please follow the below steps for operating voice recorder
 * Type 'voice recorder' to see the option from all your applications.
 * Select the option appeared on the screen.
 * Voice recorder is now open. You will see microphone symbol on your screen. 
-* Click on the microphone symbol ![](https://github.com/ketaki-p/technical-writer/blob/main/mic%20image.png) when you are ready to record.
+* Click on the microphone symbol when you are ready to record.![](https://github.com/ketaki-p/technical-writer/blob/main/mic%20image.png)
 * Click on pause symbol, if you want to pause the recording.
 * Click on the stop symbol to finish the recording.
 * Recording is completed.
