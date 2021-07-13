@@ -1,4 +1,4 @@
-# Learn how to use a voice recorder
+# How to use a voice recorder?
 This document will help you to understand how to record voice or any sound using a voice recorder.
 
 # Getting started
