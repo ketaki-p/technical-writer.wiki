@@ -1,0 +1,1 @@
+This is a sample document to understand how to use markdown and write in Github wiki
