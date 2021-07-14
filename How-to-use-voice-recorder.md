@@ -7,15 +7,14 @@ You need to have a desktop or a laptop to use a voice recorder.
 # Steps to understand how to record a voice or sound.
 Please follow the below steps for operating voice recorder
 
-* Open windows to start the application.
-* Type 'voice recorder' to see the option from all your applications.
-* Select the option appeared on the screen.
-* Voice recorder is now open. You will see microphone symbol on your screen. 
-* Click on the microphone symbol when you are ready to record.![](https://github.com/ketaki-p/technical-writer/blob/main/mic%20image.png)
-* Click on pause symbol, if you want to pause the recording.
-* Click on the stop symbol to finish the recording.
-* Recording is completed.
-* List of recordings will appear on the left side of the application. The current recording will appear on the right side of the application.
+1. Open windows to start the application.
+2. Type 'voice recorder' to see the option from all your applications.
+3. Select the option appeared on the screen.
+   Please note: Voice recorder is now open. You will see microphone symbol on your screen. ![](https://github.com/ketaki-p/technical-writer/blob/main/mic%20image%20s.png)
+5. Click on the microphone symbol when you are ready to record.
+6. Click on pause symbol, if you want to pause the recording.
+7. Click on the stop symbol to finish the recording. Recording is completed.
+8. List of recordings will appear on the left side of the application. The current recording will appear on the right side of the application.
 ![](https://github.com/ketaki-p/technical-writer/blob/main/voice%20recorder%20whole.png)
 
 # How to use the recorded files
